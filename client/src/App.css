@@ -1,0 +1,80 @@
+.hero-section {
+  background: linear-gradient(135deg, #9e63dd 0%, #377ffa 100%);
+  color: white;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 900px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Navbar container */
+.navbar-container {
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Brand */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #2c3e50;
+  letter-spacing: 1px;
+}
+
+
+/* Cart button */
+.cart-btn {
+  background: #2575fc;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.cart-btn:hover {
+  background: #155bcc;
+}
+
+/* Cart badge */
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff3d3d;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 7px;
+}
+
+.cart-page {
+  max-width: 900px;
+  margin: auto;
+}
+
+.order-card {
+  background: #f9f9fb;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.cart-summary {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+}
+
+.btn-primary {
+  background: #2575fc;
+  border: none;
+}
+.btn-primary:hover {
+  background: #155bcc;
+}
